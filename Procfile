@@ -1,0 +1,1 @@
+worker: python diamond_bot_v30_broadcast_reworked.py
